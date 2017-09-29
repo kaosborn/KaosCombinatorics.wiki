@@ -1,6 +1,6 @@
 This page shows several examples of using the `Product` class.
 Each example is a complete C# program with output included as comments.
-For complete documentation on the Kaos.Combinatorics namespace including this class, see:
+For complete documentation on the `Kaos.Combinatorics` namespace including this class, see:
 
 https://kaosborn.github.io/help/KaosCombinatorics/
 
