@@ -3,6 +3,7 @@ Each example is a complete C# program with output included as comments.
 For complete documentation on the `Kaos.Combinatorics` namespace including this class, see:
 
 https://kaosborn.github.io/help/KaosCombinatorics/
+
 ---
 First is a basic example of the [`Combination`](https://kaosborn.github.io/help/KaosCombinatorics/html/ea7aeb63-8536-c09a-036f-2d8afe643a96.htm) class.
 
