@@ -1,11 +1,11 @@
 This page contains several examples showing usage of the `Permutation` class.
 Each example is a complete C# program with output included as comments.
-For complete documentation on the `Kaos.Combinations` namespace including this class, see:
+For complete documentation on the `Kaos.Combinatorics` namespace including this class, see:
 
 https://kaosborn.github.io/help/KaosCombinatorics/
 
 ---
-Here is a basic example of the `Permutation` class that shows the contents of each iteration.
+Here is a basic example of the [`Permutation`](https://kaosborn.github.io/help/KaosCombinatorics/html/bbaadc50-10fa-dfcf-a4db-8532baaef11e.htm) class that shows the contents of each iteration.
 
 ```cs
 using System;
@@ -187,7 +187,7 @@ namespace ExampleApp
 ```
 ---
 
-Example 4 below shows usage of the [`Rank`](https://kaosborn.github.io/help/KaosCombinatorics/html/d6e911c3-aad5-31c5-55be-9e8918428178.htm) property to both get and set the position in the ordered list of permutations.
+The example below shows usage of the [`Rank`](https://kaosborn.github.io/help/KaosCombinatorics/html/d6e911c3-aad5-31c5-55be-9e8918428178.htm) property to both get and set the position in the ordered list of permutations.
 
 ```cs
 using System;
