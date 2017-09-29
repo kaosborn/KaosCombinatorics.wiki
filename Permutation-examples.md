@@ -130,7 +130,7 @@ namespace ExampleApp
 ```
 ---
 
-In the example below, the `Permute` method is used to rearrange values in another list.
+In the example below, the [`Permute`](https://kaosborn.github.io/help/KaosCombinatorics/html/8628d5f3-cb56-050c-7ae2-348d3299dea5.htm) method is used to rearrange values in another list.
 
 ```cs
 using System;
@@ -187,7 +187,7 @@ namespace ExampleApp
 ```
 ---
 
-Example 4 below shows usage of the `Rank` property to both get and set the position in the ordered list of permutations.
+Example 4 below shows usage of the [`Rank`](https://kaosborn.github.io/help/KaosCombinatorics/html/d6e911c3-aad5-31c5-55be-9e8918428178.htm) property to both get and set the position in the ordered list of permutations.
 
 ```cs
 using System;
@@ -284,7 +284,7 @@ namespace ExampleApp
 ```
 ---
 
-Lastly, an 8-Queens solution is presented which shows using the `Backtrack` method.
+Lastly, an 8-Queens solution is presented which shows using the [`Backtrack`](https://kaosborn.github.io/help/KaosCombinatorics/html/bd696315-ed10-5d52-763a-d50de8f98397.htm) method.
 
 ```cs
 //
