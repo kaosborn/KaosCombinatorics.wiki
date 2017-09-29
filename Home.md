@@ -1,0 +1,1 @@
+For examples of a combinatoric, navigate to the appropriate page on the right.
